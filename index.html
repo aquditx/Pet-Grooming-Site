@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pawfect Grooming</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <nav class="main-nav">
+
+    <!-- Left: Logo + links -->
+    <div class="nav-left">
+      <a href="#Home" class="logo-link">
+        <img src="./images/logo1.png" alt="Pawfect logo">
+      </a>
+
+      <a href="#services">Services</a>
+      <a href="#wellness">Dog Wellness</a>
+      <a href="#membership">Membership</a>
+      <a href="#location">Find a location</a>
+      <a href="#about">About</a>
+    </div>
+
+    <!-- Right: Social icons -->
+    <div class="nav-right">
+      <a href="#" class="social">
+        <img src="./images/instagram-svgrepo-com.svg" alt="Instagram">
+      </a>
+      <a href="#" class="social">
+        <img src="./images/facebook-svgrepo-com.svg" alt="Facebook">
+      </a>
+    </div>
+
+  </nav>
+</header>
+
+
+<div class="hero-img-container">
+<img src="./images/pug.jpg" alt="Banner">
+<div class="overlay-text">Fresh, Fluffy & Happy</div>
+</div>
+
+<!-- SERVICES SECTION -->
+<section id="services">
+<h2>Our Services</h2>
+<div class="services">
+<div class="card">
+<h3>Full Grooming</h3>
+<p>Bath, haircut, nail trim, and ear cleaning for your furry friend.</p>
+</div>
+
+<div class="card">
+<h3>Bath & Brush</h3>
+<p>Gentle wash with premium shampoo and blow dry.</p>
+</div>
+
+<div class="card">
+<h3>Nail Trimming</h3>
+<p>Safe and stress-free nail care.</p>
+</div>
+</div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why-us" id="wellness">
+<h2 style="color:white;">Why Choose Us?</h2>
+<ul>
+<li>Certified groomers</li>
+<li>Pet-friendly environment</li>
+<li>Premium products</li>
+<li>Calm and caring staff</li>
+</ul>
+</section>
+
+<!-- MEMBERSHIP -->
+<section id="membership">
+<h2>Membership Plans</h2>
+<div class="membership">
+<div class="card">
+<h3>Basic</h3>
+<p>1 grooming per month</p>
+</div>
+
+<div class="card">
+<h3>Premium</h3>
+<p>2 groomings per month + discounts</p>
+</div>
+</div>
+</section>
+
+<!-- LOCATION -->
+<section id="location">
+  <h2>Find a Location</h2>
+
+  <div class="address-input">
+    <label for="address">Enter your address:</label><br>
+    <input 
+      type="text" 
+      id="address" 
+      placeholder="e.g., MG Road, Bangalore"
+    >
+    <button onclick="updateMap()">Search</button>
+  </div>
+
+  <iframe
+    id="mapFrame"
+    src="https://www.google.com/maps?q=Bangalore,India&output=embed"
+    width="100%"
+    height="400"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy">
+  </iframe>
+</section>
+
+<script>
+function updateMap() {
+  const address = document.getElementById("address").value;
+
+  if (address.trim() === "") {
+    alert("Please enter an address");
+    return;
+  }
+
+  const mapFrame = document.getElementById("mapFrame");
+  const encodedAddress = encodeURIComponent(address);
+
+  mapFrame.src = `https://www.google.com/maps?q=${encodedAddress}&output=embed`;
+}
+</script>
+
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h3>Pawfect Grooming</h3>
+      <p>Making every pet look fresh, fluffy, and happy.</p>
+      <p> Banglore, India</p>
+    </div>
+
+    <div class="footer-box">
+      <h3>Quick Links</h3>
+      <a href="#services">Services</a>
+      <a href="#wellness">Dog Wellness</a>
+      <a href="#membership">Membership</a>
+      <a href="#location">Find a Location</a>
+      <a href="#about">About Us</a>
+    </div>
+
+    <div class="footer-box">
+      <h3>Our Services</h3>
+      <a href="#">Full Grooming</a>
+      <a href="#">Bath & Brush</a>
+      <a href="#">Nail Trimming</a>
+      <a href="#">Puppy Care</a>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contact</h3>
+      <p> +91 98765 43210</p>
+      <p> hello@pawfect.com</p>
+      <p> Mon–Sat: 9 AM – 7 PM</p>
+      <img src="./images/instagram-svgrepo-com.svg" alt="insta">
+      <img src="./images/facebook-svgrepo-com.svg" alt="fb">
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 Pawfect Grooming • All Rights Reserved<br>
+    <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a>
+  </div>
+</footer>
+
+
+</body>
+</html>
